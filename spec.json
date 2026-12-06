@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "tokens": {
+    "colors": {
+      "background": "oklch(1 0 0)",
+      "foreground": "oklch(0.145 0 0)",
+      "primary": "oklch(0.205 0 0)",
+      "primary-foreground": "oklch(0.985 0 0)",
+      "accent": "oklch(0.55 0.18 250)",
+      "muted": "oklch(0.6 0 0)"
+    },
+    "font_family": "Inter, ui-sans-serif, system-ui, -apple-system, sans-serif",
+    "radius": {
+      "sm": "0.375rem",
+      "md": "0.5rem",
+      "lg": "0.75rem",
+      "xl": "1rem"
+    },
+    "spacing": {
+      "xs": "0.25rem",
+      "sm": "0.5rem",
+      "md": "1rem",
+      "lg": "2rem"
+    },
+    "shadow": {
+      "sm": "0 1px 2px rgba(0,0,0,.06)",
+      "md": "0 4px 12px rgba(0,0,0,.10)",
+      "lg": "0 8px 24px rgba(0,0,0,.14)",
+      "xl": "0 16px 48px rgba(0,0,0,.18)"
+    }
+  },
+  "frames": [
+    {
+      "id": "frame-home",
+      "name": "Home",
+      "route": "/",
+      "html": "<div class=\"min-h-screen bg-background text-foreground\">\n  <nav class=\"flex items-center justify-between border-b border-border bg-surface px-6 py-3\">\n    <div class=\"flex items-center gap-2\">\n      <div class=\"h-6 w-6 rounded-md bg-primary\"></div>\n      <span class=\"text-sm font-semibold text-content\">Acme SaaS</span>\n    </div>\n    <div class=\"flex items-center gap-3 text-sm text-content-muted\">\n      <a href=\"#\" class=\"hover:text-content\">Features</a>\n      <a href=\"#\" class=\"hover:text-content\">Pricing</a>\n      <a href=\"#\" class=\"hover:text-content\">Docs</a>\n    </div>\n    <button class=\"rounded-lg bg-primary px-4 py-1.5 text-sm font-medium text-primary-foreground shadow-sm hover:opacity-90\">Get started</button>\n  </nav>\n  <section class=\"mx-auto max-w-4xl px-6 py-20 text-center\">\n    <span class=\"mb-4 inline-block rounded-full border border-border bg-surface-alt px-3 py-1 text-xs font-medium text-content-muted\">Now in public beta</span>\n    <h1 class=\"mb-4 text-5xl font-bold tracking-tight text-content\">Ship faster with AI</h1>\n    <p class=\"mx-auto mb-8 max-w-2xl text-lg text-content-muted\">The all-in-one platform that turns your ideas into production-ready apps in minutes, not months.</p>\n    <div class=\"flex justify-center gap-3\">\n      <button class=\"rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-md hover:opacity-90\">Start for free</button>\n      <button class=\"rounded-xl border border-border bg-surface px-6 py-3 text-sm font-semibold text-content hover:bg-surface-alt\">Watch demo</button>\n    </div>\n  </section>\n  <section class=\"mx-auto grid max-w-5xl grid-cols-1 gap-6 px-6 pb-16 md:grid-cols-3\">\n    <div class=\"rounded-2xl border border-border bg-surface p-6 shadow-sm\">\n      <div class=\"mb-3 h-10 w-10 rounded-xl bg-primary/10 flex items-center justify-center\">\n        <div class=\"h-4 w-4 rounded bg-primary\"></div>\n      </div>\n      <h3 class=\"mb-2 text-base font-semibold text-content\">AI-Powered Design</h3>\n      <p class=\"text-sm text-content-muted\">Generate wireframes, tokens, and architecture diagrams from a single prompt.</p>\n    </div>\n    <div class=\"rounded-2xl border border-border bg-surface p-6 shadow-sm\">\n      <div class=\"mb-3 h-10 w-10 rounded-xl bg-accent/10 flex items-center justify-center\">\n        <div class=\"h-4 w-4 rounded bg-accent\"></div>\n      </div>\n      <h3 class=\"mb-2 text-base font-semibold text-content\">One-click Deploy</h3>\n      <p class=\"text-sm text-content-muted\">Push to Vercel, Cloudflare, or your own infra with zero configuration.</p>\n    </div>\n    <div class=\"rounded-2xl border border-border bg-surface p-6 shadow-sm\">\n      <div class=\"mb-3 h-10 w-10 rounded-xl bg-muted/20 flex items-center justify-center\">\n        <div class=\"h-4 w-4 rounded bg-muted\"></div>\n      </div>\n      <h3 class=\"mb-2 text-base font-semibold text-content\">Live Collaboration</h3>\n      <p class=\"text-sm text-content-muted\">Invite your team and collaborate on designs and code in real time.</p>\n    </div>\n  </section>\n</div>",
+      "viewport": "desktop"
+    },
+    {
+      "id": "frame-dash",
+      "name": "Dashboard",
+      "route": "/dashboard",
+      "html": "<div class=\"min-h-screen bg-background text-foreground\">\n  <aside class=\"fixed inset-y-0 left-0 w-56 border-r border-border bg-surface px-3 py-4\">\n    <div class=\"mb-6 flex items-center gap-2 px-2\">\n      <div class=\"h-6 w-6 rounded-md bg-primary\"></div>\n      <span class=\"text-sm font-semibold text-content\">Acme SaaS</span>\n    </div>\n    <nav class=\"space-y-1\">\n      <a href=\"#\" class=\"flex items-center gap-2 rounded-lg bg-primary/10 px-3 py-2 text-sm font-medium text-primary\">\n        <div class=\"h-4 w-4 rounded bg-primary/40\"></div>Overview\n      </a>\n      <a href=\"#\" class=\"flex items-center gap-2 rounded-lg px-3 py-2 text-sm text-content-muted hover:bg-surface-alt hover:text-content\">\n        <div class=\"h-4 w-4 rounded bg-content-muted/30\"></div>Projects\n      </a>\n      <a href=\"#\" class=\"flex items-center gap-2 rounded-lg px-3 py-2 text-sm text-content-muted hover:bg-surface-alt hover:text-content\">\n        <div class=\"h-4 w-4 rounded bg-content-muted/30\"></div>Analytics\n      </a>\n      <a href=\"#\" class=\"flex items-center gap-2 rounded-lg px-3 py-2 text-sm text-content-muted hover:bg-surface-alt hover:text-content\">\n        <div class=\"h-4 w-4 rounded bg-content-muted/30\"></div>Team\n      </a>\n    </nav>\n  </aside>\n  <main class=\"ml-56 p-6\">\n    <div class=\"mb-6 flex items-center justify-between\">\n      <h1 class=\"text-xl font-semibold text-content\">Overview</h1>\n      <button class=\"rounded-lg bg-primary px-4 py-2 text-sm font-medium text-primary-foreground\">New project</button>\n    </div>\n    <div class=\"mb-6 grid grid-cols-2 gap-4 xl:grid-cols-4\">\n      <div class=\"rounded-2xl border border-border bg-surface p-4 shadow-sm\">\n        <p class=\"text-xs text-content-muted\">Total users</p>\n        <p class=\"mt-1 text-2xl font-bold text-content\">12,481</p>\n        <p class=\"mt-1 text-xs text-accent\">+8.2% this week</p>\n      </div>\n      <div class=\"rounded-2xl border border-border bg-surface p-4 shadow-sm\">\n        <p class=\"text-xs text-content-muted\">Active projects</p>\n        <p class=\"mt-1 text-2xl font-bold text-content\">34</p>\n        <p class=\"mt-1 text-xs text-accent\">+3 new</p>\n      </div>\n      <div class=\"rounded-2xl border border-border bg-surface p-4 shadow-sm\">\n        <p class=\"text-xs text-content-muted\">Revenue</p>\n        <p class=\"mt-1 text-2xl font-bold text-content\">$48.2k</p>\n        <p class=\"mt-1 text-xs text-accent\">+12% MoM</p>\n      </div>\n      <div class=\"rounded-2xl border border-border bg-surface p-4 shadow-sm\">\n        <p class=\"text-xs text-content-muted\">Uptime</p>\n        <p class=\"mt-1 text-2xl font-bold text-content\">99.9%</p>\n        <p class=\"mt-1 text-xs text-content-muted\">Last 30 days</p>\n      </div>\n    </div>\n    <div class=\"rounded-2xl border border-border bg-surface p-4 shadow-sm\">\n      <h2 class=\"mb-3 text-sm font-semibold text-content\">Recent activity</h2>\n      <div class=\"space-y-2\">\n        <div class=\"flex items-center gap-3 rounded-lg p-2 hover:bg-surface-alt\">\n          <div class=\"h-8 w-8 rounded-full bg-accent/20\"></div>\n          <div>\n            <p class=\"text-xs font-medium text-content\">Alice deployed v2.4</p>\n            <p class=\"text-[11px] text-content-muted\">2 minutes ago</p>\n          </div>\n        </div>\n        <div class=\"flex items-center gap-3 rounded-lg p-2 hover:bg-surface-alt\">\n          <div class=\"h-8 w-8 rounded-full bg-primary/20\"></div>\n          <div>\n            <p class=\"text-xs font-medium text-content\">Bob invited 3 members</p>\n            <p class=\"text-[11px] text-content-muted\">1 hour ago</p>\n          </div>\n        </div>\n        <div class=\"flex items-center gap-3 rounded-lg p-2 hover:bg-surface-alt\">\n          <div class=\"h-8 w-8 rounded-full bg-muted/30\"></div>\n          <div>\n            <p class=\"text-xs font-medium text-content\">Build #142 passed CI</p>\n            <p class=\"text-[11px] text-content-muted\">3 hours ago</p>\n          </div>\n        </div>\n      </div>\n    </div>\n  </main>\n</div>",
+      "viewport": "desktop"
+    },
+    {
+      "id": "frame-settings",
+      "name": "Settings",
+      "route": "/settings",
+      "html": "<div class=\"min-h-screen bg-background text-foreground\">\n  <main class=\"mx-auto max-w-2xl px-6 py-10\">\n    <h1 class=\"mb-1 text-xl font-semibold text-content\">Settings</h1>\n    <p class=\"mb-8 text-sm text-content-muted\">Manage your account and workspace preferences.</p>\n\n    <section class=\"mb-6 rounded-2xl border border-border bg-surface p-6\">\n      <h2 class=\"mb-4 text-sm font-semibold text-content\">Profile</h2>\n      <div class=\"flex items-center gap-4 mb-4\">\n        <div class=\"h-14 w-14 rounded-full bg-primary/20 flex items-center justify-center text-lg font-bold text-primary\">A</div>\n        <div>\n          <p class=\"text-sm font-medium text-content\">Admin User</p>\n          <p class=\"text-xs text-content-muted\">admin@acme.io</p>\n        </div>\n        <button class=\"ml-auto rounded-lg border border-border px-3 py-1.5 text-xs text-content hover:bg-surface-alt\">Change photo</button>\n      </div>\n      <div class=\"space-y-3\">\n        <label class=\"block\">\n          <span class=\"mb-1 block text-xs text-content-muted\">Full name</span>\n          <input type=\"text\" value=\"Admin User\" class=\"w-full rounded-lg border border-border bg-surface-alt px-3 py-2 text-sm text-content outline-none focus:border-primary\" />\n        </label>\n        <label class=\"block\">\n          <span class=\"mb-1 block text-xs text-content-muted\">Email</span>\n          <input type=\"email\" value=\"admin@acme.io\" class=\"w-full rounded-lg border border-border bg-surface-alt px-3 py-2 text-sm text-content outline-none focus:border-primary\" />\n        </label>\n      </div>\n    </section>\n\n    <section class=\"mb-6 rounded-2xl border border-border bg-surface p-6\">\n      <h2 class=\"mb-4 text-sm font-semibold text-content\">Notifications</h2>\n      <div class=\"space-y-3\">\n        <div class=\"flex items-center justify-between\">\n          <span class=\"text-sm text-content\">Email digests</span>\n          <div class=\"h-5 w-9 rounded-full bg-primary\"></div>\n        </div>\n        <div class=\"flex items-center justify-between\">\n          <span class=\"text-sm text-content\">Deployment alerts</span>\n          <div class=\"h-5 w-9 rounded-full bg-primary\"></div>\n        </div>\n        <div class=\"flex items-center justify-between\">\n          <span class=\"text-sm text-content\">Team invitations</span>\n          <div class=\"h-5 w-9 rounded-full bg-surface-alt border border-border\"></div>\n        </div>\n      </div>\n    </section>\n\n    <div class=\"flex justify-end gap-3\">\n      <button class=\"rounded-lg border border-border px-4 py-2 text-sm text-content hover:bg-surface-alt\">Cancel</button>\n      <button class=\"rounded-lg bg-primary px-4 py-2 text-sm font-medium text-primary-foreground hover:opacity-90\">Save changes</button>\n    </div>\n  </main>\n</div>",
+      "viewport": "desktop"
+    }
+  ],
+  "flow": {
+    "nodes": [
+      {
+        "id": "home",
+        "label": "Home",
+        "type": "page",
+        "color": null,
+        "x": 80.0,
+        "y": 150.0
+      },
+      {
+        "id": "dashboard",
+        "label": "Dashboard",
+        "type": "page",
+        "color": null,
+        "x": 300.0,
+        "y": 150.0
+      },
+      {
+        "id": "settings",
+        "label": "Settings",
+        "type": "page",
+        "color": null,
+        "x": 520.0,
+        "y": 150.0
+      }
+    ],
+    "edges": [
+      {
+        "from": "home",
+        "to": "dashboard",
+        "label": "Get started"
+      },
+      {
+        "from": "dashboard",
+        "to": "settings",
+        "label": "Settings"
+      }
+    ]
+  },
+  "architecture": {
+    "mermaid": "flowchart LR\n  User([User Browser])\n  CDN[CloudFront CDN]\n  FE[Next.js Frontend]\n  API[FastAPI Backend]\n  Auth[Auth Service]\n  DB[(PostgreSQL)]\n  Cache[(Redis)]\n  Blob[(Blob Storage)]\n\n  User --> CDN --> FE\n  FE --> API\n  API --> Auth\n  API --> DB\n  API --> Cache\n  API --> Blob",
+    "description": "Three-tier web application. The browser loads a Next.js frontend served via CloudFront CDN. The frontend calls a FastAPI backend which handles authentication, persists data in PostgreSQL, caches hot queries in Redis, and stores files in Blob Storage."
+  },
+  "whiteboard": {
+    "excalidraw_json": {}
+  },
+  "updated_at": "2026-12-06T05:45:31.771912Z"
+}

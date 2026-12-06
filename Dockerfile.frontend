@@ -1,0 +1,55 @@
+# ==============================================================================
+# MicroFlex Commerce — Next.js Frontend Production Dockerfile (Multi-Stage)
+# ==============================================================================
+
+FROM node:22-alpine AS deps
+WORKDIR /app
+COPY package.json package-lock.json* pnpm-lock.yaml* ./
+RUN if [ -f pnpm-lock.yaml ]; then \
+      corepack enable && pnpm install --frozen-lockfile; \
+    elif [ -f package-lock.json ]; then \
+      npm ci; \
+    else \
+      npm install --no-audit --no-fund; \
+    fi
+
+FROM node:22-alpine AS builder
+WORKDIR /app
+ENV NEXT_TELEMETRY_DISABLED=1 \
+    DOCKER_BUILD=1
+ARG NEXT_PUBLIC_API_BASE_URL=/v1
+ENV NEXT_PUBLIC_API_BASE_URL=${NEXT_PUBLIC_API_BASE_URL}
+
+COPY --from=deps /app/node_modules ./node_modules
+COPY package.json next.config.ts tsconfig.json postcss.config.mjs components.json ./
+COPY app ./app
+COPY components ./components
+COPY lib ./lib
+
+RUN npm run build
+
+# ------------------------------------------------------------------------------
+# Runtime Stage (Non-Root Standalone)
+# ------------------------------------------------------------------------------
+FROM node:22-alpine AS runtime
+WORKDIR /app
+
+ENV NODE_ENV=production \
+    NEXT_TELEMETRY_DISABLED=1 \
+    PORT=3000 \
+    HOSTNAME=0.0.0.0
+
+RUN addgroup --system --gid 10001 nodejs \
+    && adduser --system --uid 10001 nextjs
+
+COPY --from=builder --chown=nextjs:nodejs /app/.next/standalone ./
+COPY --from=builder --chown=nextjs:nodejs /app/.next/static ./.next/static
+
+USER nextjs
+
+EXPOSE 3000
+
+HEALTHCHECK --interval=30s --timeout=5s --start-period=20s --retries=3 \
+    CMD wget -qO- http://127.0.0.1:3000/ >/dev/null 2>&1 || exit 1
+
+CMD ["node", "server.js"]
